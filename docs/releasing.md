@@ -8,8 +8,8 @@ run `bun install` with the new version and commit any intentional lockfile chang
 then require the full CI checks and all five release-target build/smoke tests to
 pass before publishing with it. Do not replace the pin with `latest`.
 
-Use Node.js 24 to run the Vitest 5 suite locally, matching CI. The published
-CLI still supports Node.js 20 and newer.
+Use Node.js 24 to run the Vitest 5 suite locally, matching CI. Vitest 5 no
+longer runs on Node.js 20.
 
 ## Shared build entry point
 
